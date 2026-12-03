@@ -1,0 +1,4 @@
+# Copies of the shim with real secrets filled in
+*.configured.js
+*.env
+.DS_Store
